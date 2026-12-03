@@ -1,185 +1,185 @@
 {
-  "updated_at": "2026-12-03T12:44:21+00:00",
+  "updated_at": "2026-12-03T15:31:37+00:00",
   "items": [
     {
-      "title": "Analysis | Nvidia scandal distracts from real dangers in financing of the AI boom - The Washington Post",
+      "title": "Nvidia CEO Jensen Huang tells Senate: 'America's national security comes first'",
+      "link": "https://finance.yahoo.com/video/nvidia-ceo-jensen-huang-tells-senate-americas-national-security-comes-first-152850409.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:28:50+00:00"
+    },
+    {
+      "title": "エヌビディアCEOの議会証言とAI暗号解読への懸念でウォール街下落、暗号資産関連株急落 - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4tRVFfUWthT21IenJCSFhKeDk4RlJJSjFHTDlJWnE3S2NFdF9HZ2Z1YUFFZHVZSFVGTWItMV8zTXh4c19FbXdPVkhiWWNHUFBFaTlIZVJxaGJVNlh5ZlNWSTlTNHRoQU11OEZFV3hyYjR0ZmxB?oc=5",
+      "source": "Googleニュース",
+      "published": "2026-12-03T15:25:00+00:00"
+    },
+    {
+      "title": "Sen. Scott Highlights Bipartisan Push Scrutinizing Nvidia",
+      "link": "https://finance.yahoo.com/video/sen-scott-highlights-bipartisan-push-151700438.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:17:00+00:00"
+    },
+    {
+      "title": "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzJuVUZZMW5YeFpPSnVwaHIxbE5DTmdHQ2dSX1BibUZnSGxTVXdMOU9uWXE3enNrcGZMZThpdWh4b2pHaWRoUFdsSlZaZGJhdzBObjR6MTMxN1BZRDhuQnFabWMtZnVqZU9YZ2xIbmd2dU9VX0FRS0xiOWVNWkhZV2hndWNIUG12X1Zn?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T15:15:20+00:00"
+    },
+    {
+      "title": "UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders",
+      "link": "https://stocktwits.com/news-articles/markets/equity/ubs-sees-full-us-china-tech-decoupling-as-unlikely-amid-nvidia-ai-chip-scrutiny-favors-select-tech-leaders/cN55twsR9AI?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:15:20+00:00"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang faces mounting pressure from Congress - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOUI4cDNMemxOZEx3RFhhWERZd2U0VmJzRUkxZy1MM29FVlJPOUNzWWtqc25veVoxMGt4cWdhdFR4bEM1R2dsNmJuR182d2MyM2ktaWNmUGZ5Q3lCVDBnSGVHMzhzRWQ5RG40QS1DRFFoZTRZN2dFQW5zbm8zM1BzbEE2UHZLYTVlRVZXLXBTVlJMWV8y?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T15:13:36+00:00"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang faces mounting pressure from Congress",
+      "link": "https://finance.yahoo.com/technology/articles/nvidia-ceo-jensen-huang-faces-151336457.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:13:36+00:00"
+    },
+    {
+      "title": "Cathie Wood delivers a stark prediction for Nvidia stock - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSkVyZzNmdXk4WEJDbVdqWXN5bmN4TTBzMmYwdWVFbW9JOV9LalBEWmtQQ1pOVXdZelJ6TzJCUHl0bU0zWmVFSGFGYjM0aVZCVFZnVXFPYTRDUTkyd2l4eE9DOE5oVFVpbXhsQUYyRXRvT0xtUFBabEUtdmdVdFI5c1NHa0JTaWZMYWVlMlpMRjZmNnc2RmxoRUpNVXhBWFhJUVM4?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T15:09:38+00:00"
+    },
+    {
+      "title": "Cathie Wood delivers a stark prediction for Nvidia stock",
+      "link": "https://finance.yahoo.com/technology/ai/articles/cathie-wood-delivers-stark-prediction-150938091.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:09:38+00:00"
+    },
+    {
+      "title": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T15:05:32+00:00"
+    },
+    {
+      "title": "A Once-in-a-Decade Opportunity: Broadcom Is One of the Smartest Stocks You Can Buy Right Now",
+      "link": "https://www.fool.com/investing/2026/12/03/a-once-in-a-decade-opportunity-broadcom-is-one-of-the-smartest-stocks-you-can-buy-right-now/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:05:02+00:00"
+    },
+    {
+      "title": "VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell",
+      "link": "https://247wallst.com/investing/2026/12/03/vix-today-what-wall-streets-fear-gauge-is-telling-investors-after-the-opening-bell/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:04:30+00:00"
+    },
+    {
+      "title": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
+      "link": "https://247wallst.com/investing/2026/12/03/sp-500-today-what-investors-need-to-know-after-the-stock-market-opened/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:01:35+00:00"
+    },
+    {
+      "title": "'Big Short' Investor Sees a Market Correction Coming in 2027, Says Nvidia's Financing Worries Him More Than Data Center Bans",
+      "link": "https://www.benzinga.com/markets/prediction-markets/26/12/63831023/steve-eisman-nvidia-ai-financing?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:00:10+00:00"
+    },
+    {
+      "title": "AZIO AI Receives Additional $4.4 Million Deposit on $90.1 Million Enterprise GPU Cloud Agreement",
+      "link": "https://finance.yahoo.com/technology/ai/articles/azio-ai-receives-additional-4-150000570.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T15:00:00+00:00"
+    },
+    {
+      "title": "Smucker's stock in focus: Why an Uncrustables shortage is sweeping the nation",
+      "link": "https://finance.yahoo.com/video/smuckers-stock-in-focus-why-an-uncrustables-shortage-is-sweeping-the-nation-145906024.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T14:59:06+00:00"
+    },
+    {
+      "title": "Jensen Huang to testify before the Senate: What to pay attention to",
+      "link": "https://finance.yahoo.com/video/jensen-huang-to-testify-before-the-senate-what-to-pay-attention-to-145628708.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T14:56:28+00:00"
+    },
+    {
+      "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5RSUh0SW1UNEJGMnpoUVZiSnpmelY5T0hYVGx5V3dOZnIzX3cxdi02TW5OTG14RE5xQWlpSE55WTZBZ1VVb19YS2lTY1VMb3lPdDVfQzZaQnVfRnNwSDJQc2xBSHVrcGJQckdQc0xDX21rRU1DTE9lalo0eEZyVC1TbVdTNWdLNUR1SzNGUW1RVUNJVVBv?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T14:52:08+00:00"
+    },
+    {
+      "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock",
+      "link": "https://247wallst.com/investing/2026/12/03/metas-google-chip-deals-could-be-bad-news-for-nvidia-stock/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T14:52:08+00:00"
+    },
+    {
+      "title": "Meta’s Google Chip Deals Could Be Bad News for Nvidia Stock - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaFE3SnM0NWNzelFzZ3d3dkNTMlpuT2V0X2ZBSTlnWkFUM2tkSjFkOTV6elZ1U240R2toQnZYOXUzV2pENjB0SmM3aFBpUEhRYmZzUWJKQkpad1ltWlFsYUQ1RVF3UWZUd1lIa2RfaG50QWpxU0dGSG0xRVowSzdtbUYzZTUwZndLTEl4ZEFrN1ZxdkU2MUQ2WFBlOVFsM25VY2c4OA?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T14:52:00+00:00"
+    },
+    {
+      "title": "Nvidia Employee Says Suspected Chinese Spy Wanted a Job At The Company, Contradicting Huang Before Congress: Lawmaker",
+      "link": "https://www.ibtimes.com/nvidia-general-counsel-suspected-chinese-asset-job-request-3810469?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T14:50:28+00:00"
+    },
+    {
+      "title": "21.2% of Cathie Wood’s Portfolio Is Invested in These 3 Artificial Intelligence (AI) Stocks",
+      "link": "https://www.fool.com/investing/2026/12/03/21-2-of-cathie-wood-s-portfolio-is-invested-in-these-3-artificial-intelligence-ai-stocks/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T14:50:02+00:00"
+    },
+    {
+      "title": "Anthropic Stock Climbs Back Above Post-IPO High - Investopedia",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLWxVRDNqYjFKVlVKYUdObVYybXFkZzA5WVh2UW01Y1hJYW9DSjd4RE9lVzh5MkFEdmZkc0w1a25aVE5BNXpRYlI4bEhpb3VXanB1dUR5dVFSVDlNc0lVcmpTUFprdGtjODRZTUk2aUhtUkpDeW4zZHMzY0JCdmFMd0NoNXhCSXFWc0hEWC1BNDk1c2s?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T14:49:14+00:00"
+    },
+    {
+      "title": "Bitcoin falls, cybersecurity and quantum rise as encryption fears ripple through crypto market: AlphaCheck",
+      "link": "https://finance.yahoo.com/markets/article/bitcoin-plunges-10-as-encryption-panic-ripples-through-crypto-market-alphacheck-144745215.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T14:47:45+00:00"
+    },
+    {
+      "title": "Jim Cramer Says Micron Trades at Just 4 Times Forward Earnings Despite a 156% Rally",
+      "link": "https://247wallst.com/investing/2026/12/03/jim-cramer-says-micron-trades-at-just-4-times-forward-earnings-despite-a-156-rally/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "published": "2026-12-03T14:47:26+00:00"
+    },
+    {
+      "title": "Bitcoin drops below $53,000, and US stocks fall on worries about AI threats to encryption - Delco Times",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aNUhZYnpsdEdlU2x3bGVnU3hINm9GakJRVnhCcmJWXzdXbllYSlN4R3RoM1laaU00enFzaVhCczFnUjVmTmpvSmQ5MEdFdTN0YkFpQUw5bWprbUx2a0taVnh2enp1Yl9lSkhyZ1VkT3pqSWNnbUxqaWdFM29Bdw?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T14:37:30+00:00"
+    },
+    {
+      "title": "Wall St opens lower as Nvidia CEO Huang's Senate hearing looms - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+      "source": "Google News",
+      "published": "2026-12-03T14:35:24+00:00"
+    },
+    {
+      "title": "NvidiaのA800、中国の衛星AI学習に使用…イランの米軍基地攻撃を支援した疑い - BigGo ファイナンス",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ra1MzWXJWQV9oaHlaS1RFYWt2WWtiQ0xhMHNrUlJUVmNtUjZoLXdCeUFYd0EtQV9TMmxySWNHM2RwU2QzZWI3dmtBVXM5RG0tRlpjUndsRERuSkZNUExHU0VwX0E5S3otenQtd0VqM0k3RjVI?oc=5",
+      "source": "Googleニュース",
+      "published": "2026-12-03T14:35:00+00:00"
+    },
+    {
+      "title": "Analysis | Here’s why you should be worried about Nvidia. It’s not Jensen Huang. - The Washington Post",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORlBjTEJQemJaeV9zeDFrUWxEOVRIUzhheDByaEFTZWtLajFZTDJDRUFEa1hSUjJ3cmlYOUhsQ2FJMmFBYkJrQWtOLV83eWlNVURUOGhwdDVyaUlIUV9RaThhbTEtcXkxVjZwOXAwb0JjTXNGbXhsanFraGdqSE5rb0hxNkVYZ1JJWDJubndPUDBzb1lyOUJEejVJNkJhQ2tDV1NFWA?oc=5",
       "source": "Google News",
-      "published": "2026-12-03T12:34:58+00:00"
+      "published": "2026-12-03T14:32:46+00:00"
     },
     {
-      "title": "Stocks Down Pre-Bell as Traders Await Nvidia CEO's Senate Testimony",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-down-pre-bell-traders-123446719.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:34:46+00:00"
-    },
-    {
-      "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
-      "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:34:29+00:00"
-    },
-    {
-      "title": "Nvidia’s boardroom drama heads to the Senate. This time, the cameras are on. - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1NLS1BHcFBoY1dRMUFvaXB1WktqTGRXUTQyVTgtdl8zZWc5Tld4Y29tbzk2Q0M4YW9OM2hvQW45Y2ZQWFY5dFFhbURUWGxMOXNxWG90TW93emdVaGRFTGVXWGk3eUJSNlBCN1JjNkgwenY5ak1UVkVjbHRSdTQ2bUhRUVEwckVfWmZ6QWVQa05CaEU1WnFUbmd2b2lFY3ZyM2VOVjFxeGJnSkl4cnNxcnlETGliUQ?oc=5",
+      "title": "AI recovery falters after conflicting Nvidia testimony, crypto falls hard in early trading - Boston Herald",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkJzNUR4Xy0zVzdxRmIwa3lYdkhKTFBMclE0aFJYdjMtdnVvRHFvc3lLY3RrN3pLdkpBd3NTWEhyUTZPN1VBTWljUGx1ZDZZalZnQnRhMVV3bGV1UG1KMDR5dG9OOWJUUzZDLWdKbV9xZnprNDQ5LVpjaklFMGZ6RA?oc=5",
       "source": "Google News",
-      "published": "2026-12-03T12:28:00+00:00"
-    },
-    {
-      "title": "Chip, Chip, Hooray: 3 Reasons to Buy AMD in December",
-      "link": "https://www.fool.com/investing/2026/12/03/chip-chip-hooray-3-reasons-to-buy-amd-in-december/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:27:02+00:00"
-    },
-    {
-      "title": "'More pain for Nvidia share price ahead' if China sales restricted | Market Talk - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OLVlublVCUGRkSlB3Y0ZyNlJCd0dXYVZGdjdvNzluOWxCUG9nemtvcXdyLW1DcVFfRDA5LTRuUXF2bHFHQm1rRmozaENBd2hjVWZIYWtVVGRCb0NxR2pXNks4aFBpUGM?oc=5",
-      "source": "Google News",
-      "published": "2026-12-03T12:19:11+00:00"
-    },
-    {
-      "title": "Nvidia株、ファン・フアンCEOの上院委員会証言を前に3%超下落 - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qMkhvNDFTT3MwWnZjM1dHTWJHbV9BTndsSmhlQkxqdGxheTdGdVRRTVZyMmhnd2ZSTUQ2NE9qaWJ5WVpDQWdJWUY1Q2ZoWWJ4R1A4MkJtaDVzWFFlWW8xcTJ0RllqSHd6b1hOc0FjR3U?oc=5",
-      "source": "Googleニュース",
-      "published": "2026-12-03T12:19:00+00:00"
-    },
-    {
-      "title": "Taiwan Semiconductor Just Dropped 24% to $371—Why I Can’t Stop Buying Before Wall Street Wakes Up",
-      "link": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-just-dropped-24-to-371-why-i-cant-stop-buying-before-wall-street-wakes-up/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:15:45+00:00"
-    },
-    {
-      "title": "CoreWeave Has Plummeted 27% Year-to-Date: Following Downward Revisions This Pro Analyst Still Predicts 245% Gains",
-      "link": "https://247wallst.com/investing/2026/12/03/coreweave-has-plummeted-27-year-to-date-following-downward-revisions-this-pro-analyst-still-predicts-245-gains/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:15:19+00:00"
-    },
-    {
-      "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2029",
-      "link": "https://www.fool.com/investing/2026/12/03/prediction-a-usd5-000-investment-in-nvidia-stock-will-be-worth-this-much-by-the-end-of-2029/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:15:02+00:00"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMnBjcDdaS0hZYm1Dc3JoVXU1LWxjY3AtYlNkQU5JZDNWRkV1OFZDejNOMnppWjdoRUlyZGRxZUlxSGFaaXdNS3RSclZRMlpnWUZYdkhwTzA2Vm55WGhKOThGMTNjbDcwU2FZTDR0M2oxclZ3NGhSYlYxWERqYUdqcHpNQkV3OWxUVTZfQThqSmJfSmtYeUpuZlhTQmwxS3BWTkl6Y3BhTFlqMl9Qc3FsRjd4U3RCYUhHME5EVnBIbEh5eE9kSThhNk4wY2JubTFMWjBoOTdfSU5fY3ZS?oc=5",
-      "source": "Google News",
-      "published": "2026-12-03T12:13:25+00:00"
-    },
-    {
-      "title": "No Comeback? 15% Nvidia Broke This $1 Million Plan",
-      "link": "https://www.trefis.com/stock/nvda/articles/630830/no-comeback-15-nvidia-broke-this-1-million-plan/2026-12-03?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:09:21+00:00"
-    },
-    {
-      "title": "大手テック企業、AIが暗号を破り得ると警告 エヌビディアのフアンCEOは議会へ - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fYXFrOTlqNHEzb1lvaUVmMVhJalVaQlFRNGFZQ0tUU3NHdVdMTUFBT2x2R1VXS3VUNU1KdjF0SVBTR1dRdHNWLTZGenJ5N1paeUZKb1B4ek45ZEItTmcwTk5pMWxnM243Y3pJazdhZFJySWlQ?oc=5",
-      "source": "Googleニュース",
-      "published": "2026-12-03T12:05:00+00:00"
-    },
-    {
-      "title": "Why Is NVIDIA Stock Sliding Today?",
-      "link": "https://investorshub.advfn.com/market-news/article/41191/why-is-nvidia-stock-sliding-today?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:03:42+00:00"
-    },
-    {
-      "title": "Why Is Quantinuum Stock Surging Today?",
-      "link": "https://investorshub.advfn.com/market-news/article/41189/why-is-quantinuum-stock-surging-today?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:01:55+00:00"
-    },
-    {
-      "title": "Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee",
-      "link": "https://finance.yahoo.com/technology/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "title": "Why Jeff Bezos gave his AI away for free",
-      "link": "https://finance.yahoo.com/video/why-jeff-bezos-gave-ai-120000543.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T12:00:00+00:00"
-    },
-    {
-      "title": "Will Buffett's $157 Billion Gift Weigh On Berkshire Stock?",
-      "link": "https://www.trefis.com/stock/brk-b/articles/630525/will-buffett-s-157-billion-gift-weigh-on-berkshire-stock/2026-12-03?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T11:55:56+00:00"
-    },
-    {
-      "title": "NY株見通しー軟調か エヌビディア議会証言と新規失業保険申請件数などに注目(トレーダーズ・ウェブ) - Yahoo!ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdkpDYWlhU1hiWXBxdy1vV1lCeHpLR0JHQU1GbDc3QjlzZG12a25ZM1QtSVhrQndaa0hQLWxDOFU2c3hhU0Rwd1hucWFOV3pKUmlZZXczVktFZ3pHS2N0eXdBSVJtREdXVkMtZ3NfQUd1d29fMVhYazF5alVNM3lUVjlITFh3OTg?oc=5",
-      "source": "Googleニュース",
-      "published": "2026-12-03T11:55:05+00:00"
-    },
-    {
-      "title": "ジェンスン・フアン氏の米議会証言が波紋 テクノロジー株が下支え、アジア株はまちまち - BigGo ファイナンス",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1TmlpVmM3aHJQaDJHSmZEWVZoLXY2c3VtSDhxMWxpM3pmM1NvZnNCYVpUSFZCOExJY3J5SExZdWRfbW1kczZJelJPMW55R3ZpOHRfOEVGYkhlcHlhcl9oNUdHMWFqUVlHY0JkSFR6ZG1FT0h2?oc=5",
-      "source": "Googleニュース",
-      "published": "2026-12-03T11:55:00+00:00"
-    },
-    {
-      "title": "Analysts Warn Nvidia Stock Could Swing Wildly During Jensen Huang's Congressional Hearing",
-      "link": "https://www.ibtimes.com/nvidia-huang-live-congress-hearing-chip-exports-3810446?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T11:53:35+00:00"
-    },
-    {
-      "title": "China’s Tech Giants Are Shifting Nvidia Budgets to Local Chips. SK Hynix Has a Problem",
-      "link": "https://www.tikr.com/blog/chinas-tech-giants-are-shifting-nvidia-budgets-to-local-chips-sk-hynix-has-a-problem?ref=yahoofinance&tlnk=yf-261203-6fxwj2qj&.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T11:50:27+00:00"
-    },
-    {
-      "title": "Own Disney by Dec. 16 to Qualify for Its Semiannual Dividend. Here's How Many Shares You'd Need for $5,000 in Yearly Dividends.",
-      "link": "https://www.fool.com/investing/2026/12/03/own-disney-dec-16-qualify-semiannual-dividend-how-many-shares-need-usd5000-yearly-dividends/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T11:50:02+00:00"
-    },
-    {
-      "title": "Tencent Stocks Slip 1.43% as It Weighs Moving Half Its Nvidia Budget Home",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tencent-stocks-slip-1-43-114401155.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T11:44:01+00:00"
-    },
-    {
-      "title": "Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners",
-      "link": "https://247wallst.com/personal-finance/2026/12/03/why-wealthy-investors-own-500-individual-stocks-instead-of-an-sp-500-fund-the-losers-erase-the-tax-bill-on-the-winners/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "published": "2026-12-03T11:42:25+00:00"
-    },
-    {
-      "title": "PODCAST: Nvidia contradiction, Epstein vote, gun rights and Hezbollah protests - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQWNyLUlzS2JFYUt6TTBpazNsMEladjk3LW9vQllmNFNJUHZRZHZ2X2ZDV3loVVplYk03bTJQNDFMUV9YMjZXTkJMX0F5SUZqdnR0Ml9kczc2Z2V6QUYzekt3RW1vOExjem51YWxSUGp4VUFaaVF4b2pBd1ZrQ1hLRWlvdHlQQWo0Z2cwdWZHeDVwdFBlTWFIV0VScVR6VkpHOWNyYWRkbXhHNkNw?oc=5",
-      "source": "Google News",
-      "published": "2026-12-03T11:31:14+00:00"
-    },
-    {
-      "title": "Gazette-Mail editorial: Trump's Nvidia tampering means big economic trouble - Charleston Gazette-Mail",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQOEZzSzZSdlFDZXhadUh6WHV1Q01BNXhlUkg2OHRYOWIwSE1XQzFRbEVOTDJaSEhtREFrVjVEbHp6eHhxenZzRGZsbWhkTHZPaWNpZ1dFeDc2dDE0cHFmaTlPNnFUWXg4Z0NPM1E3WEdMMEFCWm1xakt3aGFXU21UaG43Vl9QcHJzOEtlYTM0NVo0RklEbDg0NTc5YnZXVVdjaDA5alNMdDBlSHFrUEktb0luOEJoZ1k4U0FrbWRnZlVCeU83SkFjTWttWEpyWFAwRVpBaWRTRms4SGNIN1RsMGVWNGExNmpIUU9MRENaZmZLd2ZNUE5TTEhmWGs4ejFH?oc=5",
-      "source": "Google News",
-      "published": "2026-12-03T11:10:07+00:00"
-    },
-    {
-      "title": "エヌビディア株が本日下落している理由とは - Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1pLXdwRDhmNnZKX2IxeHc4OE04N2lWSURhU3NXa2ZQa0l0aGd5bHl2NmRVS3RtR01YTkxGbnFQVGozTTBxb3FFZEYtZ3haVnphQ0RwaFQ3MXFOaHl3YXZiMTZkbDRqeGdxMXNuam5KU0p6VmV3anhN?oc=5",
-      "source": "Googleニュース",
-      "published": "2026-12-03T11:07:00+00:00"
-    },
-    {
-      "title": "Nvidia's circular financing unwind could do the work of two Fed rate hikes, Apollo's Sløk says: Chart of the Day - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbEtndGw4bFBBdWtTQURMVS1oZWVWSkJ0S3BqT1U0bENkaWhqUzdBUGtnMmVkUlhQQTZmOXQ5d3NOMmpaaUwyVnA1Wm1OZ3dRb3R1ZTEybDVXOWtMVFBJbVdsVElzWmpTMlY4eDktZnFfdWx0ZEpwcGllUEhQSnNXUEstREJxdjEzcXFHVkt1WG9SMnRmV3VBNVNiMGd3dWZFandaT3l6WWZvaU1vemZpb05pMkNZRzJyNloxOGRnRXJqek1WZjFHUUVWZDluYk0wRndlUzdscDltWHpMdzZ0dkktUG5LUXp5eWdIVEJDa29JWXp3eGJhVWRQVFhudTQ?oc=5",
-      "source": "Google News",
-      "published": "2026-12-03T11:00:00+00:00"
-    },
-    {
-      "title": "Boring stocks are beating the AI trade by a mile - Opening Bell Daily",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb0tYd09Jbm5iSFpQc19HR1JMS2RBUlcwbG5vLUkxU3ctcFdObkZCd3hoblo4S0VXdmVxb1h1T2J1YzU4bmJDREFtSmF3Wm9ZNm5wemFhaGYyT3FDYWtLdVVoQ2lvQVhZRjhQOGNOXzFDeXBGNGVqTkZtYkpFYUtTV1c2RU9OZENHSFBZZnZ0UEdFbUdlNDAxVVVTYVFtOFowSUE?oc=5",
-      "source": "Google News",
-      "published": "2026-12-03T10:54:56+00:00"
+      "published": "2026-12-03T14:18:31+00:00"
     }
   ]
 }
