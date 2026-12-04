@@ -1,11 +1,11 @@
 {
   "symbol": "NVDA",
-  "updated_at": "2026-12-04T08:46:26+00:00",
+  "updated_at": "2026-12-04T11:10:56+00:00",
   "quote": {
     "price": 150.57,
-    "previous_close": 149.9015,
-    "change": 0.6685,
-    "change_pct": 0.45,
+    "previous_close": 149.4951,
+    "change": 1.0749,
+    "change_pct": 0.72,
     "currency": "USD",
     "day_high": 152.33,
     "day_low": 146.1
