@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-08T07:49:29+00:00",
+  "updated_at": "2026-12-08T21:59:05+00:00",
   "metrics": {
-    "trailingPE": 14.056927,
-    "forwardPE": 7.881228,
-    "marketCap": 3160117608448.0,
+    "trailingPE": 13.9484415,
+    "forwardPE": 7.820404,
+    "marketCap": 3135729303552.0,
     "trailingEps": 9.31,
     "forwardEps": 16.60528,
     "pegRatio": null,
