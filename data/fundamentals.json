@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10T00:59:19+00:00",
+  "updated_at": "2026-12-10T03:51:48+00:00",
   "metrics": {
-    "trailingPE": 14.37446,
-    "forwardPE": 7.9831038,
+    "trailingPE": 14.055028,
+    "forwardPE": 7.9614363,
     "marketCap": 3207204700160.0,
-    "trailingEps": 9.24,
-    "forwardEps": 16.63764,
+    "trailingEps": 9.45,
+    "forwardEps": 16.68292,
     "pegRatio": null,
     "profitMargins": 0.62535,
     "revenueGrowth": 1.032
