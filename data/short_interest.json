@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:19:40+00:00",
+  "updated_at": "2026-12-11T11:42:09+00:00",
   "source": "FINRA via Yahoo Finance",
   "shares_short": 333748482.0,
   "shares_short_prior_month": 279579505.0,
@@ -7,6 +7,6 @@
   "short_ratio": 0.95,
   "short_percent_of_float": 0.014400001,
   "shares_outstanding": 24147000000.0,
-  "float_shares": 23188284580.0,
+  "float_shares": 23086320000.0,
   "date_short_interest": "2026-11-30T00:00:00+00:00"
 }
